@@ -1,7 +1,7 @@
 ---
 paths:
   - "convex/**"
-  - "src/containers/**"
+  - "src/features/**"
   - "src/providers/**"
 ---
 
@@ -204,7 +204,8 @@ convex/
 
 ## Using Convex from Next.js
 
-Convex hooks are used only in `src/containers/` (see CLAUDE.md "Where code goes").
+Convex is used from `src/features/<name>/` (see CLAUDE.md "Where code goes"): server
+components load data, client components use the hooks.
 
 | Need | Use |
 | --- | --- |
