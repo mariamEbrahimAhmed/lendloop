@@ -1,0 +1,19 @@
+/*
+ * Corner radius tokens: one base size, the scale is derived from it.
+ *   --radius-lg → rounded-lg
+ * Changing --radius rounds the whole app.
+ */
+
+:root {
+  --radius: 0.625rem; /* 10px */
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}

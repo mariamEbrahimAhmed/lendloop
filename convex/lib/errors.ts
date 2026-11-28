@@ -47,10 +47,7 @@ export function appError(code: ErrorCode, details: Record<string, Value> = {}) {
 }
 
 /** True if `error` came from appError() (and has `code`, when given). */
-export function isAppError(
-  error: unknown,
-  code?: ErrorCode,
-): error is ConvexError<AppErrorData> {
+export function isAppError(error: unknown, code?: ErrorCode): error is ConvexError<AppErrorData> {
   if (!(error instanceof ConvexError)) return false;
   const data: unknown = error.data;
   return (

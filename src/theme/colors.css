@@ -22,20 +22,29 @@
   --color-brand-900: #1a423d;
 
   /* ---------- Semantic colors: light-dark(<light>, <dark>) ---------- */
+  /* Neutrals are plain greys (Tailwind's zinc); teal is only for accents. */
   /* Surfaces */
-  --color-background: light-dark(#ffffff, #0b0f0e);
-  --color-surface: light-dark(#f7f8f8, #141a19);
-  --color-surface-muted: light-dark(#eef0f0, #1d2523);
-  --color-border: light-dark(#e2e5e4, #2a3331);
+  --color-background: light-dark(#ffffff, #0f0f11);
+  --color-surface: light-dark(#fafafa, #18181b); /* navbar, sidebar, cards */
+  --color-surface-muted: light-dark(#f4f4f5, #27272a); /* hover, inputs */
+  --color-border: light-dark(#e4e4e7, #2e2e33);
 
   /* Text */
-  --color-foreground: light-dark(#151a19, #ecefee);
-  --color-foreground-muted: light-dark(#5b6664, #9aa5a3);
+  --color-foreground: light-dark(#18181b, #fafafa);
+  --color-foreground-muted: light-dark(#71717a, #a1a1aa);
 
   /* Actions */
   --color-primary: light-dark(var(--color-brand-600), var(--color-brand-400));
   --color-primary-hover: light-dark(var(--color-brand-700), var(--color-brand-300));
-  --color-primary-foreground: light-dark(#ffffff, #0b0f0e);
+  --color-primary-foreground: light-dark(#ffffff, #0f0f11);
+  /* Brand-tinted background for selected things (current page, chosen option) */
+  --color-primary-subtle: light-dark(
+    var(--color-brand-100),
+    color-mix(in oklch, var(--color-brand-400) 16%, transparent)
+  );
+
+  /* Dimmed backdrop behind drawers and dialogs */
+  --color-overlay: light-dark(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.6));
 
   /* Status */
   --color-success: light-dark(#15803d, #4ade80);

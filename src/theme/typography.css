@@ -3,6 +3,7 @@
  *   --text-heading        → text-heading
  *   --font-weight-regular → font-regular
  * Tailwind's own scales (text-sm, font-bold …) still work alongside these.
+ * New size/weight names must also be added to cn.ts (class merging).
  */
 
 @theme {

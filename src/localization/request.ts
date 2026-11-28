@@ -8,9 +8,7 @@ import { routing } from "./routing";
 // so pages stay statically prerendered per language (works with cacheComponents).
 export default getRequestConfig(async ({ locale: override }) => {
   const requested = override ?? (await rootLocale());
-  const locale = hasLocale(routing.locales, requested)
-    ? requested
-    : routing.defaultLocale;
+  const locale = hasLocale(routing.locales, requested) ? requested : routing.defaultLocale;
 
   return {
     locale,
