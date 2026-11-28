@@ -4,7 +4,6 @@ import { getTranslations } from "next-intl/server";
 import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDirection, routing } from "@/localization/routing";
-import { DirectionProvider } from "@/providers/direction-provider";
 import { LocalizationProvider } from "@/providers/localization-provider";
 import { themeScript } from "@/theme/mode";
 import "../globals.css";
@@ -49,12 +48,10 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
       </head>
       <body className="min-h-full flex flex-col">
         <LocalizationProvider>
-          <DirectionProvider dir={getDirection(locale)}>
-            <header className="flex items-center gap-4 border-b border-border bg-surface px-6 py-3">
-              <span className="font-semibold">{t("appName")}</span>
-            </header>
-            {children}
-          </DirectionProvider>
+          <header className="flex items-center gap-4 border-b border-border bg-surface px-6 py-3">
+            <span className="font-semibold">{t("appName")}</span>
+          </header>
+          {children}
         </LocalizationProvider>
       </body>
     </html>

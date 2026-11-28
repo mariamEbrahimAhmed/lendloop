@@ -38,7 +38,7 @@ export function Drawer({
   className,
   children,
 }: DrawerProps) {
-  // The slide animation needs a physical side; DirectionProvider (root layout) knows the direction.
+  // The slide animation needs a physical side; LocalizationProvider sets the direction.
   const fromLeft = (side === "start") === (Direction.useDirection() === "ltr");
 
   return (
