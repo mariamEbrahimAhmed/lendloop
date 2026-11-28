@@ -11,7 +11,7 @@ export async function Landing() {
       <h1 className="text-display font-bold">{t("title")}</h1>
       <p className="max-w-md text-body text-foreground-muted">{t("subtitle")}</p>
       <Button asChild size="lg">
-        <Link href="/tools">{t("browseTools")}</Link>
+        <Link href="/sign-in">{t("signIn")}</Link>
       </Button>
     </main>
   );

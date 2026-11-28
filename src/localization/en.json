@@ -5,6 +5,7 @@
   },
   "Header": {
     "appName": "LendLoop",
+    "signIn": "Sign in",
     "languages": {
       "en": "English",
       "ar": "العربية"
@@ -27,7 +28,7 @@
   "Home": {
     "title": "LendLoop",
     "subtitle": "Borrow the tools you need from your neighbors, and lend the ones you have.",
-    "browseTools": "Browse tools"
+    "signIn": "Sign in"
   },
   "Pages": {
     "tools": {
