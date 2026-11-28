@@ -32,8 +32,6 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
 
-  const t = await getTranslations("Header");
-
   return (
     <html
       lang={locale}
@@ -47,12 +45,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-full flex flex-col">
-        <LocalizationProvider>
-          <header className="flex items-center gap-4 border-b border-border bg-surface px-6 py-3">
-            <span className="font-semibold">{t("appName")}</span>
-          </header>
-          {children}
-        </LocalizationProvider>
+        {/* The navbar (and sidebar) come from the page-group layouts. */}
+        <LocalizationProvider>{children}</LocalizationProvider>
       </body>
     </html>
   );

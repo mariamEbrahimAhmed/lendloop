@@ -4,10 +4,20 @@
     "description": "لوحة الحي لإعارة الأدوات"
   },
   "Header": {
-    "appName": "LendLoop"
+    "appName": "LendLoop",
+    "languages": {
+      "en": "English",
+      "ar": "العربية"
+    },
+    "theme": {
+      "light": "التبديل إلى المظهر الفاتح",
+      "dark": "التبديل إلى المظهر الداكن"
+    }
   },
   "Home": {
-    "title": "LendLoop"
+    "title": "LendLoop",
+    "subtitle": "استعر الأدوات التي تحتاجها من جيرانك، وأعِر ما لديك منها.",
+    "browseTools": "تصفح الأدوات"
   },
   "Errors": {
     "bad_request": "هناك خطأ في البيانات المرسلة. يرجى التحقق منها والمحاولة مرة أخرى.",

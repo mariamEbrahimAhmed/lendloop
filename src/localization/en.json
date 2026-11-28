@@ -4,10 +4,20 @@
     "description": "Neighborhood tool-lending board"
   },
   "Header": {
-    "appName": "LendLoop"
+    "appName": "LendLoop",
+    "languages": {
+      "en": "English",
+      "ar": "العربية"
+    },
+    "theme": {
+      "light": "Switch to light theme",
+      "dark": "Switch to dark theme"
+    }
   },
   "Home": {
-    "title": "LendLoop"
+    "title": "LendLoop",
+    "subtitle": "Borrow the tools you need from your neighbors, and lend the ones you have.",
+    "browseTools": "Browse tools"
   },
   "Errors": {
     "bad_request": "Something in your request isn't valid. Please check it and try again.",
