@@ -47,6 +47,19 @@
       "description": "Tools currently borrowed and lent."
     }
   },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or was moved.",
+    "backHome": "Back to home"
+  },
+  "ErrorPage": {
+    "title": "Something went wrong",
+    "description": "We couldn't load this page. Please try again.",
+    "retry": "Try again"
+  },
+  "Loading": {
+    "label": "Loading…"
+  },
   "Errors": {
     "bad_request": "Something in your request isn't valid. Please check it and try again.",
     "unauthenticated": "Please sign in to continue.",
