@@ -1,8 +1,14 @@
 @import "tailwindcss";
 @import "../theme/index.css";
 
-body {
-  background: var(--color-background);
-  color: var(--color-foreground);
-  font-family: var(--font-sans);
+@layer base {
+  * {
+    @apply border-border outline-primary/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }

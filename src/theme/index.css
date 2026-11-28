@@ -5,8 +5,10 @@
  * Tailwind merges all @theme blocks, so tokens can live in whichever file fits:
  *   typography.css  font sizes, weights, families
  *   colors.css      brand palette, light/dark semantic colors, mode rules
- * Add a new file here (e.g. spacing.css, radius.css) when a new token type appears.
+ *   radius.css      corner radius scale
+ * Add a new file here (e.g. spacing.css) when a new token type appears.
  */
 
 @import "./typography.css";
 @import "./colors.css";
+@import "./radius.css";
