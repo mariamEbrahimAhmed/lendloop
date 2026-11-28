@@ -5,6 +5,7 @@
   },
   "Header": {
     "appName": "LendLoop",
+    "signIn": "تسجيل الدخول",
     "languages": {
       "en": "English",
       "ar": "العربية"
@@ -27,7 +28,7 @@
   "Home": {
     "title": "LendLoop",
     "subtitle": "استعر الأدوات التي تحتاجها من جيرانك، وأعِر ما لديك منها.",
-    "browseTools": "تصفح الأدوات"
+    "signIn": "تسجيل الدخول"
   },
   "Pages": {
     "tools": {

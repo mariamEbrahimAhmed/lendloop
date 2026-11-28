@@ -4,8 +4,9 @@ import { getTranslations } from "next-intl/server";
 import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDirection, routing } from "@/localization/routing";
+import { ThemeScript } from "@/components/layout/theme-script";
+import { AuthProvider } from "@/providers/auth-provider";
 import { LocalizationProvider } from "@/providers/localization-provider";
-import { themeScript } from "@/theme/mode";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -41,12 +42,13 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
       suppressHydrationWarning
     >
       <head>
-        {/* Applies the saved light/dark choice before the first paint (no flash). */}
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <ThemeScript />
       </head>
       <body className="min-h-full flex flex-col">
         {/* The navbar (and sidebar) come from the page-group layouts. */}
-        <LocalizationProvider>{children}</LocalizationProvider>
+        <LocalizationProvider>
+          <AuthProvider>{children}</AuthProvider>
+        </LocalizationProvider>
       </body>
     </html>
   );
