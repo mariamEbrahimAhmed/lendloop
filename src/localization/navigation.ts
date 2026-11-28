@@ -3,5 +3,4 @@ import { routing } from "./routing";
 
 // Use these instead of next/link and next/navigation: they add the
 // current language to URLs automatically (<Link href="/tools"> → /ar/tools).
-export const { Link, redirect, usePathname, useRouter, getPathname } =
-  createNavigation(routing);
+export const { Link, redirect, usePathname, useRouter, getPathname } = createNavigation(routing);

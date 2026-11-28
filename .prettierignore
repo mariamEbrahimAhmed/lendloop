@@ -1,0 +1,7 @@
+# Generated or managed by tools
+convex/_generated/
+.next/
+package-lock.json
+next-env.d.ts
+# Prose: formatted by hand
+*.md
