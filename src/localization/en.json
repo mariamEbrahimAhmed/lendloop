@@ -14,10 +14,38 @@
       "dark": "Switch to dark theme"
     }
   },
+  "Nav": {
+    "label": "Main",
+    "description": "Links to the app pages.",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "tools": "Browse tools",
+    "myTools": "My tools",
+    "requests": "Requests",
+    "loans": "Loans"
+  },
   "Home": {
     "title": "LendLoop",
     "subtitle": "Borrow the tools you need from your neighbors, and lend the ones you have.",
     "browseTools": "Browse tools"
+  },
+  "Pages": {
+    "tools": {
+      "title": "Browse tools",
+      "description": "Tools your neighbors are lending."
+    },
+    "myTools": {
+      "title": "My tools",
+      "description": "The tools you lend out."
+    },
+    "requests": {
+      "title": "Requests",
+      "description": "Borrow requests you sent and received."
+    },
+    "loans": {
+      "title": "Loans",
+      "description": "Tools currently borrowed and lent."
+    }
   },
   "Errors": {
     "bad_request": "Something in your request isn't valid. Please check it and try again.",
